@@ -39,7 +39,7 @@ It is not finished. I also used cloud AI to help build it. Running without it is
 
 ## Author and licence
 
-Idea and direction: NGOKSHING NG (Dexter). Written with AI-assisted tools.
+Idea and direction: NGOKSHING NG (Dexter). Written with help from SonneBFE, my own AI system setup, which runs on third-party AI models.
 Copyright 2026 the author.
 
 **The ideas here are free for everyone to use, build on and improve. There is no fee.**
